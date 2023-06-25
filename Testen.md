@@ -35,3 +35,5 @@ Ten slotte hebben wij nog een HTML validator gebruikt om de HTML code te testen.
 
 <img src="https://github.com/Tristandemuijnck/performance-matters-ultitv/assets/43402897/b4d80faf-e191-4d97-8b43-c929acdd1b1f" width=600>
 
+
+# 
